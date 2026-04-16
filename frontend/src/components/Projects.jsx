@@ -4,10 +4,10 @@ import { motion } from "framer-motion";
 import { ExternalLink } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 
-import careerquillImg from "../assets/careerquill.png";
-import flowmindImg from "../assets/flowmind.png";
-import proctorlyImg from "../assets/proctorly.png";
-import hiremeImg from "../assets/hireme.png";
+import proctorlyImg from "../assets/privelege.png";
+import flowmindImg from "../assets/semantic.png";
+import careerquillImg from "../assets/rarity_score.jpeg";   // malware project image
+import hiremeImg from "../assets/frontend.png";
 
 const projects = [
   {
@@ -55,6 +55,28 @@ const projects = [
     image: flowmindImg,
     accent: "from-violet-400/40",
   },
+  {
+  title: "Android Malware Detection GNN",
+  subtitle: "Graph Neural Network Malware Classifier",
+  description:
+    "Developed an Android malware detection system using Graph Neural Networks to analyze application behavior and classify malicious APKs with graph-based learning techniques.",
+  highlights: [
+    "Graph-based malware detection",
+    "Android APK behavioral analysis",
+    "GNN-powered classification",
+  ],
+  tech: [
+    "Python",
+    "Graph Neural Networks",
+    "Machine Learning",
+    "Cybersecurity",
+    "Android Security",
+  ],
+  github: "https://github.com/Nidhivjha/Android-Malware-Detection-GNN",
+  live: "",
+  image: careerquillImg,
+  accent: "from-emerald-400/40",
+},
 
   {
     title: "Vector Frontend Assignment",
